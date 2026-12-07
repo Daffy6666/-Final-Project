@@ -1,0 +1,28 @@
+train clips: 21 {'idle': 5, 'kick': 6, 'punch': 5, 'squat': 5}
+test clips: 4 ['idle/idle_front_guard_test', 'kick/kick_front_frontkick_test', 'punch/punch_front_straight_test', 'squat/squat_front_normal_test']
+[    11s] baseline seed=42 LOCO window_acc=0.453 clip_acc=0.476
+           baseline seed=42 TEST window_acc=0.514 clip_acc=0.750
+[    21s] baseline seed=43 LOCO window_acc=0.465 clip_acc=0.571
+           baseline seed=43 TEST window_acc=0.595 clip_acc=0.750
+[    31s] baseline seed=44 LOCO window_acc=0.541 clip_acc=0.571
+           baseline seed=44 TEST window_acc=0.541 clip_acc=0.750
+[    92s] mlp_plus seed=42 LOCO window_acc=0.585 clip_acc=0.667
+           mlp_plus seed=42 TEST window_acc=0.676 clip_acc=0.750
+[   155s] mlp_plus seed=43 LOCO window_acc=0.597 clip_acc=0.667
+           mlp_plus seed=43 TEST window_acc=0.676 clip_acc=0.750
+[   218s] mlp_plus seed=44 LOCO window_acc=0.597 clip_acc=0.571
+           mlp_plus seed=44 TEST window_acc=0.622 clip_acc=0.750
+[   273s] cnn1d seed=42 LOCO window_acc=0.648 clip_acc=0.714
+           cnn1d seed=42 TEST window_acc=0.703 clip_acc=0.750
+[   330s] cnn1d seed=43 LOCO window_acc=0.686 clip_acc=0.762
+           cnn1d seed=43 TEST window_acc=0.676 clip_acc=0.750
+[   387s] cnn1d seed=44 LOCO window_acc=0.654 clip_acc=0.762
+           cnn1d seed=44 TEST window_acc=0.703 clip_acc=0.750
+[   491s] gru seed=42 LOCO window_acc=0.585 clip_acc=0.667
+           gru seed=42 TEST window_acc=0.676 clip_acc=0.750
+[   597s] gru seed=43 LOCO window_acc=0.629 clip_acc=0.619
+           gru seed=43 TEST window_acc=0.541 clip_acc=0.500
+[   703s] gru seed=44 LOCO window_acc=0.579 clip_acc=0.714
+           gru seed=44 TEST window_acc=0.568 clip_acc=0.500
+
+BEST: cnn1d  total time 708 s

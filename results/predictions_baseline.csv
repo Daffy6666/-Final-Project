@@ -1,0 +1,5 @@
+clip,true,pred,conf,correct,n_frames,n_windows,p_idle,p_kick,p_punch,p_squat
+idle/idle_front_guard_test.npz,idle,idle,0.4324,1,150,9,0.4324,0.4017,0.0758,0.0901
+kick/kick_front_frontkick_test.npz,kick,kick,0.9978,1,147,8,0.0004,0.9978,0.0,0.0018
+punch/punch_front_straight_test.npz,punch,squat,0.9705,0,175,10,0.0041,0.0011,0.0243,0.9705
+squat/squat_front_normal_test.npz,squat,squat,0.6801,1,166,10,0.0772,0.1848,0.0579,0.6801

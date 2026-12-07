@@ -1,0 +1,6 @@
+{
+  "idle": 0,
+  "kick": 1,
+  "punch": 2,
+  "squat": 3
+}

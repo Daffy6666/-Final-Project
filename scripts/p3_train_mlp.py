@@ -17,7 +17,7 @@ LEARNING_RATE = 0.001
 
 
 class ActionMLP(nn.Module):
-    def __init__(self, input_size=30 * 99, num_classes=2):
+    def __init__(self, input_size=30 * 99, num_classes=4):  # idle, kick, punch, squat
         super().__init__()
 
         self.network = nn.Sequential(
@@ -64,7 +64,8 @@ def main():
     )
 
     # Create MLP model
-    model = ActionMLP().to(device)
+    num_classes = int(max(y_train.max(), y_val.max())) + 1  # derived from dataset labels
+    model = ActionMLP(num_classes=num_classes).to(device)
 
     criterion = nn.CrossEntropyLoss()
     optimizer = torch.optim.Adam(

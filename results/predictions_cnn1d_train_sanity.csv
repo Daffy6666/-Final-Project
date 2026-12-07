@@ -1,0 +1,2 @@
+clip,true,pred,conf,correct,n_frames,n_windows,p_idle,p_kick,p_punch,p_squat
+squat_front_normal.npz,squat,squat,0.9923,1,145,8,0.002,0.0031,0.0025,0.9923

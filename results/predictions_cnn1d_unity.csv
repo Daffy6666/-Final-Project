@@ -1,0 +1,2 @@
+clip,true,pred,conf,correct,n_frames,n_windows,p_idle,p_kick,p_punch,p_squat
+kick_front_frontkick_test.npz,kick,kick,0.9877,1,147,8,0.0016,0.9877,0.0057,0.005

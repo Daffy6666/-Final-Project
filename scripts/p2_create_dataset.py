@@ -5,8 +5,13 @@ import pandas as pd
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent.parent
-INPUT_DIR = ROOT / "data" / "raw_keypoints"
-OUTPUT_DIR = ROOT / "data" / "dataset"
+import argparse
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--input-dir", default=str(ROOT / "data" / "raw_keypoints"))  # e.g. data/processed
+_ap.add_argument("--output-dir", default=str(ROOT / "data" / "dataset"))
+_args, _ = _ap.parse_known_args()
+INPUT_DIR = Path(_args.input_dir)
+OUTPUT_DIR = Path(_args.output_dir)
 
 SEQ_LENGTH = 30
 STRIDE = 15
@@ -72,7 +77,7 @@ def build_dataset():
     rng = np.random.default_rng(SEED)
 
     class_dirs = sorted(
-        p for p in INPUT_DIR.iterdir() if p.is_dir()
+        p for p in INPUT_DIR.iterdir() if p.is_dir() and p.name not in ("test", "plots")  # skip held-out test clips and plot folder
     )
 
     if not class_dirs:

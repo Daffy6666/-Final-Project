@@ -1,0 +1,105 @@
+[
+ {
+  "clip": "kick_front_frontkick_test.npz",
+  "true": "kick",
+  "pred": "kick",
+  "conf": 0.9877,
+  "correct": 1,
+  "n_frames": 147,
+  "n_windows": 8,
+  "p_idle": 0.0016,
+  "p_kick": 0.9877,
+  "p_punch": 0.0057,
+  "p_squat": 0.005,
+  "windows": [
+   {
+    "start": 0,
+    "end": 29,
+    "pred": "kick",
+    "probs": [
+     0.0058,
+     0.944,
+     0.0222,
+     0.028
+    ]
+   },
+   {
+    "start": 15,
+    "end": 44,
+    "pred": "kick",
+    "probs": [
+     0.0,
+     0.9999,
+     0.0,
+     0.0001
+    ]
+   },
+   {
+    "start": 30,
+    "end": 59,
+    "pred": "kick",
+    "probs": [
+     0.0,
+     0.9998,
+     0.0,
+     0.0002
+    ]
+   },
+   {
+    "start": 45,
+    "end": 74,
+    "pred": "kick",
+    "probs": [
+     0.0,
+     0.9999,
+     0.0,
+     0.0001
+    ]
+   },
+   {
+    "start": 60,
+    "end": 89,
+    "pred": "kick",
+    "probs": [
+     0.0,
+     0.9999,
+     0.0,
+     0.0001
+    ]
+   },
+   {
+    "start": 75,
+    "end": 104,
+    "pred": "kick",
+    "probs": [
+     0.0,
+     0.9999,
+     0.0,
+     0.0001
+    ]
+   },
+   {
+    "start": 90,
+    "end": 119,
+    "pred": "kick",
+    "probs": [
+     0.0,
+     0.9998,
+     0.0,
+     0.0001
+    ]
+   },
+   {
+    "start": 105,
+    "end": 134,
+    "pred": "kick",
+    "probs": [
+     0.0073,
+     0.958,
+     0.0236,
+     0.0111
+    ]
+   }
+  ]
+ }
+]
